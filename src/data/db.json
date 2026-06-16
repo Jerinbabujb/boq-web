@@ -1,0 +1,1982 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Jerin Babu",
+      "email": "jerinbabujb007@gmail.com",
+      "role": "admin",
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "name": "John Estimator",
+      "email": "estimator@company.com",
+      "role": "estimator",
+      "status": "active"
+    },
+    {
+      "id": "3",
+      "name": "Sarah Viewer",
+      "email": "viewer@company.com",
+      "role": "viewer",
+      "status": "active"
+    },
+    {
+      "id": "u-1781623658458",
+      "name": "test2",
+      "email": "test2@gmail.com",
+      "role": "admin",
+      "status": "active"
+    }
+  ],
+  "historicalRates": [
+    {
+      "id": "r1",
+      "itemName": "Excavation and Footings Plain Concrete 1:2:4",
+      "keywords": [
+        "excavate",
+        "footing",
+        "plain concrete",
+        "1:2:4"
+      ],
+      "descriptionPattern": "Excavate footings and supply/pouring plain concrete 1:2:4 to fix columns",
+      "unit": "PC",
+      "unitRate": 1500
+    },
+    {
+      "id": "r2",
+      "itemName": "Steel Columns RHS 80x40x3mm with antirust",
+      "keywords": [
+        "column",
+        "rhs",
+        "80x40x3mm",
+        "antirust"
+      ],
+      "descriptionPattern": "Supply and fix columns made from steel RHS 80x40x3mm with antirust paint",
+      "unit": "PC",
+      "unitRate": 4800
+    },
+    {
+      "id": "r3",
+      "itemName": "Rafters RHS 80x40x3mm fixed with antirust",
+      "keywords": [
+        "rafter",
+        "rhs",
+        "80x40x3",
+        "antirust"
+      ],
+      "descriptionPattern": "Supply and fix the rafters RHS 80x40x3 mm, with antirust, fixed on columns",
+      "unit": "LM",
+      "unitRate": 2500
+    },
+    {
+      "id": "r4",
+      "itemName": "Purlins RHS 60X30X3mm",
+      "keywords": [
+        "purlin",
+        "rhs",
+        "60x30x3",
+        "antirust"
+      ],
+      "descriptionPattern": "Supply and fix purlins RHS 60X30X3 mm with antirust / perimeter",
+      "unit": "LM",
+      "unitRate": 1600
+    },
+    {
+      "id": "r5",
+      "itemName": "Corrugated Metal Sheets Roof 0.35mm",
+      "keywords": [
+        "roof",
+        "generator",
+        "corrugated",
+        "sheets",
+        "zinc",
+        "0.35"
+      ],
+      "descriptionPattern": "Provide & fix roof from corrugated metal sheets (zinc) of 0.35 mm thickness",
+      "unit": "SM",
+      "unitRate": 3500
+    },
+    {
+      "id": "r6",
+      "itemName": "Expanded Metal Wall covering supported by RHS",
+      "keywords": [
+        "expanded",
+        "metal",
+        "wall",
+        "expanada",
+        "generator",
+        "60x30x3"
+      ],
+      "descriptionPattern": "Supply and fix expanded metal wall supported by RHS 60x30x3 mm",
+      "unit": "SM",
+      "unitRate": 2800
+    },
+    {
+      "id": "r7",
+      "itemName": "Double Leaf Steel Door 2.2x1.2m",
+      "keywords": [
+        "door",
+        "steel",
+        "double leaf",
+        "2.2x1.2m",
+        "rhs",
+        "80x40x3"
+      ],
+      "descriptionPattern": "Steel door size 2.2x1.2m double leaf made of steel RHS external frame 80x40x3",
+      "unit": "ITEM",
+      "unitRate": 15500
+    },
+    {
+      "id": "r8",
+      "itemName": "Excavation for Wall Foundation",
+      "keywords": [
+        "excavation",
+        "wall",
+        "foundation",
+        "depth",
+        "width"
+      ],
+      "descriptionPattern": "Excavation for wall foundation depth 0.2 m, width 0.3 m",
+      "unit": "LM",
+      "unitRate": 900
+    },
+    {
+      "id": "r9",
+      "itemName": "Brick Wall 200mm thickness",
+      "keywords": [
+        "brick",
+        "wall",
+        "200",
+        "thickness",
+        "mortar"
+      ],
+      "descriptionPattern": "Provide and build 1 brick wall 200 mm thickness c/s mortar",
+      "unit": "LM",
+      "unitRate": 3800
+    },
+    {
+      "id": "r10",
+      "itemName": "Internal & External Plastering 20mm",
+      "keywords": [
+        "plaster",
+        "plastering",
+        "cement",
+        "sand",
+        "external",
+        "internal"
+      ],
+      "descriptionPattern": "Apply Internal & external and Top Plastering 20 mm thick cement sand",
+      "unit": "SM",
+      "unitRate": 1800
+    },
+    {
+      "id": "r11",
+      "itemName": "Floor Plain Concrete Grade 20 10cm",
+      "keywords": [
+        "concrete",
+        "plain",
+        "floor",
+        "1:2:4",
+        "grade 20",
+        "10cm"
+      ],
+      "descriptionPattern": "Cast Plain concrete 1:2:4 Grade 20 at floor concrete, 10cm thick min",
+      "unit": "SM",
+      "unitRate": 4100
+    },
+    {
+      "id": "r12",
+      "itemName": "Anitrust & Oil Paint on Metal (Three coats)",
+      "keywords": [
+        "paint",
+        "coats",
+        "oil",
+        "antirust",
+        "metal"
+      ],
+      "descriptionPattern": "Supply and apply three coats of oil based paint on expanded metal or structures",
+      "unit": "SM",
+      "unitRate": 1200
+    },
+    {
+      "id": "r13",
+      "itemName": "Water Based Exterior Emulsion Weather Shield",
+      "keywords": [
+        "paint",
+        "water based",
+        "weather shield",
+        "emulsion",
+        "walls"
+      ],
+      "descriptionPattern": "Supply and apply three coats of water based weather shield external emulsion paint",
+      "unit": "SM",
+      "unitRate": 1400
+    },
+    {
+      "id": "r14",
+      "itemName": "Mild steel window 120x120cm protective",
+      "keywords": [
+        "window",
+        "steel",
+        "120x120",
+        "fiberglass",
+        "screens"
+      ],
+      "descriptionPattern": "Supply and install ribbed heavy-duty steel window size 120x120cm with frames",
+      "unit": "no",
+      "unitRate": 8500
+    }
+  ],
+  "boqs": [
+    {
+      "id": "boq-guest-house-demo",
+      "name": "BOQ for Various Construction Works - Guest House",
+      "description": "Initial complete engineering estimate for Metal and Mansonry Works, Electrification, and Police Post.",
+      "createdAt": "2026-06-15T10:00:00.000Z",
+      "createdBy": "Jerin Babu",
+      "lastModified": "2026-06-16T15:27:03.572Z",
+      "status": "pending",
+      "items": [
+        {
+          "id": "i1-1",
+          "itemCode": "1.1",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "1 - CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Excavate footings size 0.4x0.4 m, 0.5 m depth and supply and poring plain concrete 1:2:4 to fix the columns",
+          "unit": "PC",
+          "quantity": 12,
+          "unitRate": 1500,
+          "totalRate": 18000
+        },
+        {
+          "id": "i1-2",
+          "itemCode": "1.2",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "1 - CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Supply and fix the column height 3.0 m above NGL, 0.5m under NGL in the first side and 2.7 m abov NGL, 0.5 m under NGL in the second side,columns support are made from steel RHS 80x40x3mm with antirust, fixed on above concrete footing. And as per drawings",
+          "unit": "PC",
+          "quantity": 8,
+          "unitRate": 4800,
+          "totalRate": 38400
+        },
+        {
+          "id": "i1-3",
+          "itemCode": "1.3",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "1 - CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Supply and fix the rafters RHS 80x40x3 mm, with antirust, fixed on the columns. And as per drawings",
+          "unit": "LM",
+          "quantity": 18,
+          "unitRate": 2500,
+          "totalRate": 45000
+        },
+        {
+          "id": "i1-4",
+          "itemCode": "1.4",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "1 - CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Supply and fix the purlins RHS 60X30X3 mm, with antirust, fixed on the rafters. And also as horizontal bracing for supporting around the room perimeter with 60x30x3 mm RHS.",
+          "unit": "LM",
+          "quantity": 54,
+          "unitRate": 1600,
+          "totalRate": 86400
+        },
+        {
+          "id": "i1-5",
+          "itemCode": "1.5",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "1 - CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Provide and fix for roof for generator, from corrugated metal sheets (zinc) of 0.35 mm thickness, fixed to steel rafters, including all ridges, fixing bolts, J bolts, connection washers and all other necessary accessories as per manufacturer's specifications.",
+          "unit": "SM",
+          "quantity": 26,
+          "unitRate": 3500,
+          "totalRate": 91000
+        },
+        {
+          "id": "i1-6",
+          "itemCode": "1.6",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "1 - CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Supply and fix expanada metal for Wall of the generator, supported by 60x30x3 mm RHS around the rooms. The rate of RHS 60x30x3 mm rate will be as the above purline item rate, this rate only for expanada metal.",
+          "unit": "SM",
+          "quantity": 80,
+          "unitRate": 2800,
+          "totalRate": 224000
+        },
+        {
+          "id": "i1-7",
+          "itemCode": "1.7",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "1 - CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Supply and fix steel door size 2.2x1.2m double leaf, made of steel RHS exernal frame 80x40x3 mm and internal frame 60x30x3 mm, heavy metal sheet 2mm thickness and all other necessary accessories as per manufacturer's specifications.",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 15500,
+          "totalRate": 15500
+        },
+        {
+          "id": "i1-8",
+          "itemCode": "1.8",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "1 - CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Excavation for wall foundation depth 0.2 m, width 0.3 m around the generator room.",
+          "unit": "LM",
+          "quantity": 20,
+          "unitRate": 900,
+          "totalRate": 18000
+        },
+        {
+          "id": "i1-9",
+          "itemCode": "1.9",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "1 - CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Provide and build 1 (one) brick wall 200 mm thickness c/s mortar around the guard booth. wall height 0.7 m above NGL and 0.2 m under NGL, as per specifications & drawings and directions of the Engineer.",
+          "unit": "LM",
+          "quantity": 20,
+          "unitRate": 3800,
+          "totalRate": 76000
+        },
+        {
+          "id": "i2-1",
+          "itemCode": "2.1",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "2 - GRILLS-GUEST HOUSE/OFFICE",
+          "description": "Mild steel grills fabricated from MS measuring 60x30x3mm frames with high tensile steel mesh of 16mm diameter bars scaled at 150mm. 1200X2100 permanently fixed with stainless mosquito mesh two layers at the office extension",
+          "unit": "PC",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "i2-2",
+          "itemCode": "2.5",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "2 - GRILLS-GUEST HOUSE/OFFICE",
+          "description": "1200x2100 with frame and hinges to be opened as per drawing for offices",
+          "unit": "PC",
+          "quantity": 6,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "i3-1",
+          "itemCode": "3.1",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "3 - CAR PARKING SHADE-GUEST HOUSE",
+          "description": "Excavation of 600x600x1000mm deep holes to receive steel columns",
+          "unit": "CM",
+          "quantity": 8,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "i3-7",
+          "itemCode": "3.7",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "3 - CAR PARKING SHADE-GUEST HOUSE",
+          "description": "0.35mm Thick Galvanised Corrugated Iron sheets fixed on the roof frame with J-bolts and rubber washers",
+          "unit": "SM",
+          "quantity": 90,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "i4-1",
+          "itemCode": "4.1",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "4 - RENOVATION OF SECURITY BOOTH - GUESTHOUSE",
+          "description": "Supply and install Flush mounting single socket outlet of 16A 1Phase for the two police posts the rate including all necessary connection made",
+          "unit": "PC",
+          "quantity": 4,
+          "unitRate": 0,
+          "totalRate": 0
+        }
+      ]
+    },
+    {
+      "id": "boq-1781623079084",
+      "name": "ANNEX C- FINANCIAL OFFER FORM & BOQ 11 PAGES ESTIMATE",
+      "description": "This document outlines the Bill of Quantities for construction, repair, and electrical works for generator platforms, security booths, guest houses, and office facilities.",
+      "createdAt": "2026-06-16T15:17:59.084Z",
+      "createdBy": "Jerin Babu",
+      "lastModified": "2026-06-16T15:19:02.005Z",
+      "status": "draft",
+      "items": [
+        {
+          "id": "itm-1781623079083-0",
+          "itemCode": "1.1",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Excavate footings size 0.4x0.4 m, 0.5 m depth and supply and poring plain concrete 1:2:4 to fix the columns",
+          "unit": "PC",
+          "quantity": 12,
+          "unitRate": 1500,
+          "totalRate": 18000
+        },
+        {
+          "id": "itm-1781623079083-1",
+          "itemCode": "1.2",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Supply and fix the column height 3.0 m above NGL, 0.5m under NGL in the first side and 2.7 m abov NGL, 0.5 m under NGL in the second side,columns support are made from steel RHS 80x40x3mm with antirust, fixed on above concrete footing. And as per drawings",
+          "unit": "PC",
+          "quantity": 8,
+          "unitRate": 4800,
+          "totalRate": 38400
+        },
+        {
+          "id": "itm-1781623079083-2",
+          "itemCode": "1.3",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Supply and fix the rafters RHS 80x40x3 mm, with antirust, fixed on the columns. And as per drawings",
+          "unit": "LM",
+          "quantity": 18,
+          "unitRate": 2500,
+          "totalRate": 45000
+        },
+        {
+          "id": "itm-1781623079083-3",
+          "itemCode": "1.4",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Supply and fix the purlins RHS 60X30X3 mm, with antirust, fixed on the rafters. And also as horizontal bracing for supporting around the room perimeter with 60x30x3 mm RHS.",
+          "unit": "LM",
+          "quantity": 54,
+          "unitRate": 1600,
+          "totalRate": 86400
+        },
+        {
+          "id": "itm-1781623079083-4",
+          "itemCode": "1.5",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Provide and fix for roof for generator, from corrugated metal sheets (zinc) of 0.35 mm thickness, fixed to steel rafters, including all ridges, fixing bolts, J bolts, connection washers and all other necessary accessories as per manufacturer's specifications.",
+          "unit": "SM",
+          "quantity": 26,
+          "unitRate": 3500,
+          "totalRate": 91000
+        },
+        {
+          "id": "itm-1781623079083-5",
+          "itemCode": "1.6",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Supply and fix expanada metal for Wall of the generator, supported by 60x30x3 mm RHS around the rooms. The rate of RHS 60x30x3 mm rate will be as the above purline item rate, this rate only for expanada metal.",
+          "unit": "SM",
+          "quantity": 80,
+          "unitRate": 2800,
+          "totalRate": 224000
+        },
+        {
+          "id": "itm-1781623079083-6",
+          "itemCode": "1.7",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Supply and fix steel door size 2.2x1.2m double leaf, made of steel RHS exernal frame 80x40x3 mm and internal frame 60x30x3 mm, heavy metal sheet 2mm thickness and all other necessary accessories as per manufacturer's specifications.",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 15500,
+          "totalRate": 15500
+        },
+        {
+          "id": "itm-1781623079083-7",
+          "itemCode": "1.8",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Excavation for wall foundation depth 0.2 m, width 0.3 m around the generator room.",
+          "unit": "LM",
+          "quantity": 20,
+          "unitRate": 900,
+          "totalRate": 18000
+        },
+        {
+          "id": "itm-1781623079083-8",
+          "itemCode": "1.9",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Provide and build 1 (one) brick wall 200 mm thickness c/s mortar around the guard booth. wall height 0.7 m above NGL and 0.2 m under NGL, as per specifications & drawings and directions of the Engineer.",
+          "unit": "LM",
+          "quantity": 20,
+          "unitRate": 3800,
+          "totalRate": 76000
+        },
+        {
+          "id": "itm-1781623079083-9",
+          "itemCode": "1.10",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Supply, provide & apply Internal & external and Top Plastering 20 mm thick cement sand 1:8 mix finished semi rough for external walls & smooth internally, in the generator shed walls curing up to seven day’s minimum.",
+          "unit": "SM",
+          "quantity": 16,
+          "unitRate": 1800,
+          "totalRate": 28800
+        },
+        {
+          "id": "itm-1781623079084-10",
+          "itemCode": "1.11",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Supply,level and compact minimum 600mm approved quarry material as back fill in preparation for the ground slab",
+          "unit": "SM",
+          "quantity": 24,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-11",
+          "itemCode": "1.12",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Provide & Cast Plain concrete 1:2:4 Grade 20, at Floor concrete, 10cm thick min. Rate to include for surface rendering with 1:2:4 cement mix and floated with cement. Also rate to include for form work, workmanship and curing for 7 days min. in guard booth floor, as directed by the engineer.",
+          "unit": "SM",
+          "quantity": 24,
+          "unitRate": 4100,
+          "totalRate": 98400
+        },
+        {
+          "id": "itm-1781623079084-12",
+          "itemCode": "1.13",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Supply and apply three (3) coats of water based, weather shield external emulsion paint of approved brand and manufacture, on generator shed curbing walls, and color as directed by site engineer.",
+          "unit": "SM",
+          "quantity": 16,
+          "unitRate": 1400,
+          "totalRate": 22400
+        },
+        {
+          "id": "itm-1781623079084-13",
+          "itemCode": "1.14",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CONSTRUCTION OF GENERATOR PLATFORM & SHED GUEST HOUSE",
+          "description": "Supply and apply three (3) coats of oil based, paint of approved brand and manufacture, on generator shed expanded metal as directed by the engineer.",
+          "unit": "SM",
+          "quantity": 70,
+          "unitRate": 1200,
+          "totalRate": 84000
+        },
+        {
+          "id": "itm-1781623079084-14",
+          "itemCode": "2.1",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "GRILLS-GUEST HOUSE/OFFICE",
+          "description": "1200X2100 permanently fixed with stainless mosquito mesh two layers at the office extension",
+          "unit": "PC",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-15",
+          "itemCode": "2.2",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "GRILLS-GUEST HOUSE/OFFICE",
+          "description": "1200X2100 permanently fixed with stainless mosquito mesh two layers at the guesthouse",
+          "unit": "PC",
+          "quantity": 2,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-16",
+          "itemCode": "2.3",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "GRILLS-GUEST HOUSE/OFFICE",
+          "description": "1400x2100 with frame and hinges opened as per the drawing for Office block B",
+          "unit": "PC",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-17",
+          "itemCode": "2.4",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "GRILLS-GUEST HOUSE/OFFICE",
+          "description": "1400x2100 permanently fixed with stainless mosquito mesh, two layers at the office extension",
+          "unit": "PC",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-18",
+          "itemCode": "2.5",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "GRILLS-GUEST HOUSE/OFFICE",
+          "description": "1200x2100 with frame and hinges to be opened as per drawing for offices",
+          "unit": "PC",
+          "quantity": 6,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-19",
+          "itemCode": "2.6",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "GRILLS-GUEST HOUSE/OFFICE",
+          "description": "500x500 permanently fixed for bathroom vents with two layer stainless mosquito mesh for office extension",
+          "unit": "PC",
+          "quantity": 10,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-20",
+          "itemCode": "2.7",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "GRILLS-GUEST HOUSE/OFFICE",
+          "description": "Repair the main entrance door grill by introducing a new frame 60x30x3mm and relocate the three locking mechanism",
+          "unit": "PC",
+          "quantity": 4,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-21",
+          "itemCode": "2.8",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "GRILLS-GUEST HOUSE/OFFICE",
+          "description": "Backfill with existing brick debris outside the office block and pour plain concrete as a ramp for the entrance gate with a serated finish for vehicle approach and extend existing pvc drainage pipes",
+          "unit": "CM",
+          "quantity": 5,
+          "unitRate": 4100,
+          "totalRate": 20500
+        },
+        {
+          "id": "itm-1781623079084-22",
+          "itemCode": "3.1",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CAR PARKING SHADE-GUEST HOUSE",
+          "description": "Excavation of 600x600x1000mm deep holes to receive steel columns",
+          "unit": "CM",
+          "quantity": 8,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-23",
+          "itemCode": "3.2",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CAR PARKING SHADE-GUEST HOUSE",
+          "description": "Mass concrete class 25 to anchor columns to the ground",
+          "unit": "CM",
+          "quantity": 3,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-24",
+          "itemCode": "3.3",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CAR PARKING SHADE-GUEST HOUSE",
+          "description": "Mild steel Circuler Hollow section, CHS, 75mm Dimater, 3mm thick for columns",
+          "unit": "LM",
+          "quantity": 55,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-25",
+          "itemCode": "3.4",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CAR PARKING SHADE-GUEST HOUSE",
+          "description": "Mild steel Rectangular Hollow Section, 80x40x3mm for Tiebeams and rafters",
+          "unit": "LM",
+          "quantity": 65,
+          "unitRate": 2500,
+          "totalRate": 162500
+        },
+        {
+          "id": "itm-1781623079084-26",
+          "itemCode": "3.5",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CAR PARKING SHADE-GUEST HOUSE",
+          "description": "Mild steel Rectangular Hollow Section,60x30x3mm for Purlins spaced at 1000mm Center to centre",
+          "unit": "LM",
+          "quantity": 96,
+          "unitRate": 1600,
+          "totalRate": 153600
+        },
+        {
+          "id": "itm-1781623079084-27",
+          "itemCode": "3.6",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CAR PARKING SHADE-GUEST HOUSE",
+          "description": "Mild steel Rectangular Hollow Section,40x40x3mm for Ties and struts",
+          "unit": "LM",
+          "quantity": 28,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-28",
+          "itemCode": "3.7",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CAR PARKING SHADE-GUEST HOUSE",
+          "description": "0.35mm Thick Galvanised Corrugated Iron sheets fixed on the roof frame with J-bolts and rubber washers",
+          "unit": "SM",
+          "quantity": 90,
+          "unitRate": 3500,
+          "totalRate": 315000
+        },
+        {
+          "id": "itm-1781623079084-29",
+          "itemCode": "3.8",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CAR PARKING SHADE-GUEST HOUSE",
+          "description": "Applying two coats of antirust paint to all metal surfaces",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 1200,
+          "totalRate": 1200
+        },
+        {
+          "id": "itm-1781623079084-30",
+          "itemCode": "3.9",
+          "lotName": "LOT 1: METAL AND MANSORY WORKS",
+          "subLotName": "CAR PARKING SHADE-GUEST HOUSE",
+          "description": "Applying three coats of oil based paint to all metal surfaces",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 1200,
+          "totalRate": 1200
+        },
+        {
+          "id": "itm-1781623079084-31",
+          "itemCode": "4.1",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "RENOVATION OF SECURITY BOOTH - GUESTHOUSE",
+          "description": "Supply and install Flush mounting single socket outlet of 16A 1Phase for the two police posts the rate including all necessary connection made",
+          "unit": "PC",
+          "quantity": 4,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-32",
+          "itemCode": "4.2",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "RENOVATION OF SECURITY BOOTH - GUESTHOUSE",
+          "description": "Relocate and install the two window air conditioner from the roof rooms to the police posts the rate includes power switch with sockets and other fittings",
+          "unit": "PC",
+          "quantity": 2,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-33",
+          "itemCode": "4.3",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "RENOVATION OF SECURITY BOOTH - GUESTHOUSE",
+          "description": "Repair existing armed police booth by sealing leaking roof and repair of floor boards, replacement of broken window glass and connect to the nearby power source",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-34",
+          "itemCode": "4.4",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "RENOVATION OF SECURITY BOOTH - GUESTHOUSE",
+          "description": "Repair the un-armed security guard booth by increasing the container height to 2.1meter and add two windows measuring 600x600mm windows covered with fibre glass",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-35",
+          "itemCode": "4.5",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "RENOVATION OF SECURITY BOOTH - GUESTHOUSE",
+          "description": "Clear bushes inside and out side the compound as directed on site",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-36",
+          "itemCode": "4.6",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "RENOVATION OF SECURITY BOOTH - GUESTHOUSE",
+          "description": "supply and fix form material to fill all the gaps at the iron sheets for the pedestrain unarmed guards booth",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-37",
+          "itemCode": "4.7",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "RENOVATION OF SECURITY BOOTH - GUESTHOUSE",
+          "description": "Apply three coats oil based paint on both interior and exterior of the existing guard booth",
+          "unit": "SM",
+          "quantity": 96,
+          "unitRate": 1200,
+          "totalRate": 115200
+        },
+        {
+          "id": "itm-1781623079084-38",
+          "itemCode": "4.8",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "RENOVATION OF SECURITY BOOTH - GUESTHOUSE",
+          "description": "Fabricate grills to fill the gap on top of the perimeter gates for the guesthouse. The grill will be 200mm wide covering the entire gate",
+          "unit": "PC",
+          "quantity": 3,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-39",
+          "itemCode": "5.1",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "WAREHOUSE POLICE BOOTH",
+          "description": "Excavate footings size 0.4x0.4 m, 0.5 m depth and supply and poring plain concrete 1:2:4 to fix the columns",
+          "unit": "PC",
+          "quantity": 5,
+          "unitRate": 1500,
+          "totalRate": 7500
+        },
+        {
+          "id": "itm-1781623079084-40",
+          "itemCode": "5.2",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "WAREHOUSE POLICE BOOTH",
+          "description": "Supply and fix the column height 3.0 m above NGL, 0.5m under NGL in the first side and 2.7 m abov NGL, 0.5 m under NGL in the second side,columns support are made from steel RHS 80x40x3mm with antirust, fixed on above concrete footing. And as per drawings",
+          "unit": "PC",
+          "quantity": 5,
+          "unitRate": 4800,
+          "totalRate": 24000
+        },
+        {
+          "id": "itm-1781623079084-41",
+          "itemCode": "5.3",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "WAREHOUSE POLICE BOOTH",
+          "description": "Supply and fix the rafters RHS 80x40x3 mm, with antirust, fixed on the columns. And as per drawings",
+          "unit": "LM",
+          "quantity": 12,
+          "unitRate": 2500,
+          "totalRate": 30000
+        },
+        {
+          "id": "itm-1781623079084-42",
+          "itemCode": "5.4",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "WAREHOUSE POLICE BOOTH",
+          "description": "Supply and fix the purlins RHS 60X30X3 mm, with antirust, fixed on the rafters. And also as horizontal bracing for supporting around the room perimeter with 60x30x3 mm RHS.",
+          "unit": "LM",
+          "quantity": 45,
+          "unitRate": 1600,
+          "totalRate": 72000
+        },
+        {
+          "id": "itm-1781623079084-43",
+          "itemCode": "5.5",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "WAREHOUSE POLICE BOOTH",
+          "description": "Provide and fix for roof and walls of both, from corrugated metal sheets (zinc) of 0.35 mm thickness, fixed to steel rafters, including all ridges, fixing bolts, J bolts, connection washers and all other necessary accessories as per manufacturer's specifications.",
+          "unit": "SM",
+          "quantity": 50,
+          "unitRate": 3500,
+          "totalRate": 175000
+        },
+        {
+          "id": "itm-1781623079084-44",
+          "itemCode": "5.6",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "WAREHOUSE POLICE BOOTH",
+          "description": "Supply and fix steel door size 2.2x1.2m double leaf, made of steel RHS exernal frame 80x40x3 mm and internal frame 60x30x3 mm, heavy metal sheet 2mm thickness and all other necessary accessories as per manufacturer's specifications.",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 15500,
+          "totalRate": 15500
+        },
+        {
+          "id": "itm-1781623079084-45",
+          "itemCode": "5.7",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "WAREHOUSE POLICE BOOTH",
+          "description": "Supply and fix steel door size 1x1m single leaf, made of steel RHS exernal frame 60x40x3 mm and internal frame 60x30x3 with expanded wire mesh as grill with a tranparent fibre glass for necessary accessories as per manufacturer's specifications.",
+          "unit": "ITEM",
+          "quantity": 2,
+          "unitRate": 15500,
+          "totalRate": 31000
+        },
+        {
+          "id": "itm-1781623079084-46",
+          "itemCode": "5.8",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "WAREHOUSE POLICE BOOTH",
+          "description": "Excavation for wall foundation depth 0.2 m, width 0.3 m around the police room.",
+          "unit": "LM",
+          "quantity": 12,
+          "unitRate": 900,
+          "totalRate": 10800
+        },
+        {
+          "id": "itm-1781623079084-47",
+          "itemCode": "5.9",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "WAREHOUSE POLICE BOOTH",
+          "description": "Provide and build 1 (one) brick wall 200 mm thickness c/s mortar around the guard booth. wall hight 0.7 m above NGL and 0.2 m under NGL, as per specifications & drawings and directions of the Engineer.",
+          "unit": "LM",
+          "quantity": 12,
+          "unitRate": 3800,
+          "totalRate": 45600
+        },
+        {
+          "id": "itm-1781623079084-48",
+          "itemCode": "5.10",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "WAREHOUSE POLICE BOOTH",
+          "description": "Supply, provide & apply Internal & external and Top Plastering 20 mm thick cement sand 1:8 mix finished semi rough for external walls & smooth internally, in the generator shed walls curingg up to three day’s minimum.",
+          "unit": "SM",
+          "quantity": 9,
+          "unitRate": 1800,
+          "totalRate": 16200
+        },
+        {
+          "id": "itm-1781623079084-49",
+          "itemCode": "5.11",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "WAREHOUSE POLICE BOOTH",
+          "description": "Provide & Cast Plain concrete 1:2:4 Grade 20, at Floor concrete, 10cm thick min. Rate to include for surface rendering with 1:2:4 cement mix and floated with cement. Also rate to include for form work, workmanship and curing for 7 days min. in guard booth floor, as directed by the engineer.",
+          "unit": "SM",
+          "quantity": 9,
+          "unitRate": 4100,
+          "totalRate": 36900
+        },
+        {
+          "id": "itm-1781623079084-50",
+          "itemCode": "5.12",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "WAREHOUSE POLICE BOOTH",
+          "description": "Supply and apply three (3) coats of water based, weather shield external emulsion paint of approved brand and manufacture, on generator shed curbing walls, and color as directed by site engineer.",
+          "unit": "SM",
+          "quantity": 16,
+          "unitRate": 1400,
+          "totalRate": 22400
+        },
+        {
+          "id": "itm-1781623079084-51",
+          "itemCode": "5.13",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "TOILET",
+          "description": "2x1 meter prefabricated toilet booth from mild steel frame of 60x30x3mm with GCI iron sheet cover for both walls and roof on a concrete foundation with brick masonry foundation walling. The booth will be installed with an approved WC connected to the toilet pit inside the warehouse. The booth will have metal fabricated door with mortice locks. The works include connection to the fresh water line and installation of a wash handbasin outside the toilet to be located next to the police booth. All metal surfaces will be painted with antirust and two coats of oil based paint. Install vent connected to the power source",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 1200,
+          "totalRate": 1200
+        },
+        {
+          "id": "itm-1781623079084-52",
+          "itemCode": "5.14",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "TOILET",
+          "description": "Supply,level and compact minimum 300mm approved quarry material as back fill in preparation for the gorund slab",
+          "unit": "SM",
+          "quantity": 24,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-53",
+          "itemCode": "5.15",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "TOILET",
+          "description": "Deliver, level and compact at optimum moisture approved quarry select material at the entrance of the warehouse door to facilitate access of trucks and vehicles",
+          "unit": "CM",
+          "quantity": 10,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-54",
+          "itemCode": "5.16",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "TOILET",
+          "description": "General repair of th existing entrace gate, sand paper and paint with three coats of oil based paint to Engineer's approval",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 1200,
+          "totalRate": 1200
+        },
+        {
+          "id": "itm-1781623079084-55",
+          "itemCode": "5.17",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "Electrical for the booth and toilet",
+          "description": "2\" pvc pipe for laying of cables from the power line alonng the fence to the security booth",
+          "unit": "LM",
+          "quantity": 18,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-56",
+          "itemCode": "5.18",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "Electrical for the booth and toilet",
+          "description": "3 core, 6sqmm cable for connecting thesecurity booth to the main power distribution along the fence",
+          "unit": "LM",
+          "quantity": 45,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-57",
+          "itemCode": "5.19",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "Electrical for the booth and toilet",
+          "description": "4 way Distribution box for police booth connected to the main power source",
+          "unit": "PC",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-58",
+          "itemCode": "5.2",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "Electrical for the booth and toilet",
+          "description": "MCCBS, 32A, 20A",
+          "unit": "PC",
+          "quantity": 5,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-59",
+          "itemCode": "5.21",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "Electrical for the booth and toilet",
+          "description": "Ceiling fan comlete with control switch",
+          "unit": "PC",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-60",
+          "itemCode": "5.22",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "Electrical for the booth and toilet",
+          "description": "Two way one gang switch",
+          "unit": "PC",
+          "quantity": 2,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-61",
+          "itemCode": "5.23",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "Electrical for the booth and toilet",
+          "description": "Double outlet socket",
+          "unit": "PC",
+          "quantity": 2,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-62",
+          "itemCode": "5.24",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "Electrical for the booth and toilet",
+          "description": "Ceiling rose light fitting",
+          "unit": "PC",
+          "quantity": 2,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-63",
+          "itemCode": "5.25",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "Electrical for the booth and toilet",
+          "description": "Window AC complete with sockets and installation cables 6sqmm",
+          "unit": "PC",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-64",
+          "itemCode": "6.1",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "EXTERNAL PAINTING-GUESTHOUSE",
+          "description": "Scrap, clean and prepare general surface areas to be free from molds, cracks, and any other unwanted materials. Use white cement sealant where applicable",
+          "unit": "SM",
+          "quantity": 710,
+          "unitRate": 1800,
+          "totalRate": 1278000
+        },
+        {
+          "id": "itm-1781623079084-65",
+          "itemCode": "6.2",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "EXTERNAL PAINTING-GUESTHOUSE",
+          "description": "Prepare the surface with general primer/undercoat in readiness for the paint",
+          "unit": "SM",
+          "quantity": 710,
+          "unitRate": 1200,
+          "totalRate": 852000
+        },
+        {
+          "id": "itm-1781623079084-66",
+          "itemCode": "6.3",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "EXTERNAL PAINTING-GUESTHOUSE",
+          "description": "Apply three coats of weather guard exterior paint to the approved color scheme",
+          "unit": "SM",
+          "quantity": 710,
+          "unitRate": 1200,
+          "totalRate": 852000
+        },
+        {
+          "id": "itm-1781623079084-67",
+          "itemCode": "6.4",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "EXTERNAL PAINTING-GUESTHOUSE",
+          "description": "Prepare surfaces and primer paint for all external balustrades at the balcony",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-68",
+          "itemCode": "6.5",
+          "lotName": "LOT II - MINOR METAL REPAIRS, PAINTING AND ELECTRIC",
+          "subLotName": "EXTERNAL PAINTING-GUESTHOUSE",
+          "description": "Apply oil based paint on all metal surfaces as directed by UNHCR Engineer",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 1200,
+          "totalRate": 1200
+        },
+        {
+          "id": "itm-1781623079084-69",
+          "itemCode": "7.1",
+          "lotName": "LOT III - ELECTRIFICATION",
+          "subLotName": "ELECTRICAL WORKS-GUESTHOUSE AND OFFICE",
+          "description": "Flourescent lighting fittings: 2x40W, 240v, 50Hz, IP20 four feet with double parabolic high purity aluminium louver and electronic ballast, as Phillips OR equivalent for Guesthouse",
+          "unit": "PC",
+          "quantity": 10,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-70",
+          "itemCode": "7.2",
+          "lotName": "LOT III - ELECTRIFICATION",
+          "subLotName": "ELECTRICAL WORKS-GUESTHOUSE AND OFFICE",
+          "description": "Ditto: 2 feet for Rooms for Guesthouse",
+          "unit": "PC",
+          "quantity": 23,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-71",
+          "itemCode": "7.3",
+          "lotName": "LOT III - ELECTRIFICATION",
+          "subLotName": "ELECTRICAL WORKS-GUESTHOUSE AND OFFICE",
+          "description": "Two way one gang switch, 10A,240V,MK UK or equally approved; Guesthouse",
+          "unit": "PC",
+          "quantity": 50,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-72",
+          "itemCode": "7.4",
+          "lotName": "LOT III - ELECTRIFICATION",
+          "subLotName": "ELECTRICAL WORKS-GUESTHOUSE AND OFFICE",
+          "description": "One way one gang switch, 10A, 240V, MK Uk or equally aproved: Guesthouse",
+          "unit": "PC",
+          "quantity": 30,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-73",
+          "itemCode": "7.5",
+          "lotName": "LOT III - ELECTRIFICATION",
+          "subLotName": "ELECTRICAL WORKS-GUESTHOUSE AND OFFICE",
+          "description": "Socket outlets, 13 A, 240V with indicator lamp and switch, 3 pin rectangular for Guesthouse",
+          "unit": "PC",
+          "quantity": 60,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-74",
+          "itemCode": "7.6",
+          "lotName": "LOT III - ELECTRIFICATION",
+          "subLotName": "ELECTRICAL WORKS-GUESTHOUSE AND OFFICE",
+          "description": "Duplex socket outlet, 13A,250V with indicator lamp and switch, 3 pin rectuangular for Guesthouse and Office extension",
+          "unit": "PC",
+          "quantity": 130,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-75",
+          "itemCode": "7.7",
+          "lotName": "LOT III - ELECTRIFICATION",
+          "subLotName": "ELECTRICAL WORKS-GUESTHOUSE AND OFFICE",
+          "description": "Alarm control panel 1 loop complete with power cable for Guest house",
+          "unit": "PC",
+          "quantity": 8,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-76",
+          "itemCode": "7.8",
+          "lotName": "LOT III - ELECTRIFICATION",
+          "subLotName": "ELECTRICAL WORKS-GUESTHOUSE AND OFFICE",
+          "description": "Alarm bell installation, testing and commisioning of switch outlets, wiring, boxes and all other accessories required, specified and approved by engineer for Guest house",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-77",
+          "itemCode": "7.9",
+          "lotName": "LOT III - ELECTRIFICATION",
+          "subLotName": "ELECTRICAL WORKS-GUESTHOUSE AND OFFICE",
+          "description": "100A MCCB, 600v, 3 phase, 50Hz NO, 18 ways complete with distribution board for security light at the guest house and one for the Office extension",
+          "unit": "ITEM",
+          "quantity": 2,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-78",
+          "itemCode": "7.10",
+          "lotName": "LOT III - ELECTRIFICATION",
+          "subLotName": "ELECTRICAL WORKS-GUESTHOUSE AND OFFICE",
+          "description": "MCCBs, 30A,25A,20A,15A,10A,5A for guesthouse and office extension",
+          "unit": "PC",
+          "quantity": 32,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-79",
+          "itemCode": "7.11",
+          "lotName": "LOT III - ELECTRIFICATION",
+          "subLotName": "ELECTRICAL WORKS-GUESTHOUSE AND OFFICE",
+          "description": "Installation, testing and commisioning of standby generator 250KVA Complete with necessary accessories-35sqmm cable, cable cleats, , earthing as approved",
+          "unit": "ITEM",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-80",
+          "itemCode": "7.12",
+          "lotName": "LOT III - ELECTRIFICATION",
+          "subLotName": "ELECTRICAL WORKS-GUESTHOUSE AND OFFICE",
+          "description": "250w outdoor high pressure sodium street lights IP65 Die casting Aluminum for HPS Lamps",
+          "unit": "ITEM",
+          "quantity": 20,
+          "unitRate": 15500,
+          "totalRate": 310000
+        },
+        {
+          "id": "itm-1781623079084-81",
+          "itemCode": "7.13",
+          "lotName": "LOT III - ELECTRIFICATION",
+          "subLotName": "ELECTRICAL WORKS-GUESTHOUSE AND OFFICE",
+          "description": "GI Pipes 2 inch diameter, 5 meter long with clips including welding two 500mm long GI pipe lamp holdersand concrete lugs for the perimeter lighting. Provide for excavation and concrete works of 500mm deep for the foundation of the pole",
+          "unit": "ITEM",
+          "quantity": 28,
+          "unitRate": 900,
+          "totalRate": 25200
+        },
+        {
+          "id": "itm-1781623079084-82",
+          "itemCode": "7.14",
+          "lotName": "LOT III - ELECTRIFICATION",
+          "subLotName": "ELECTRICAL WORKS-GUESTHOUSE AND OFFICE",
+          "description": "6mmsq three core cable for installation of security lights, 90m rolls",
+          "unit": "ROLLS",
+          "quantity": 4,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-83",
+          "itemCode": "8.1",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Mobilization, Establishing contractor's camps, supply equipment ,personnel, Lab, accommodation and construction plant on the site,",
+          "unit": "L.S",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-84",
+          "itemCode": "8.2",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Demobilization, removal of site establishments of the contractor's organization, camps and reinstating the site to the existed conditions",
+          "unit": "L.S",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-85",
+          "itemCode": "8.3",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Excavation for strip foundation 80 cm depth, 50 cm width, rate to includes disposal of excavation to away or selected area/use.",
+          "unit": "ml",
+          "quantity": 83,
+          "unitRate": 900,
+          "totalRate": 74700
+        },
+        {
+          "id": "itm-1781623079084-86",
+          "itemCode": "8.4",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Supply and build stone strip foundation under the wall 0.5 m width x 0.8 m depth, with filling by sand by layers, watered well.",
+          "unit": "ml",
+          "quantity": 83,
+          "unitRate": 900,
+          "totalRate": 74700
+        },
+        {
+          "id": "itm-1781623079084-87",
+          "itemCode": "8.5",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide and build 2 (Two) brick wall height 0.3 m from NGL, of first class ordinary burnt red clay bricks in c/s 1:8 mortar for wall plinth, as per specifications & drawings. All types of bricks must be approved by the Engineer before using.",
+          "unit": "ml",
+          "quantity": 83,
+          "unitRate": 3800,
+          "totalRate": 315400
+        },
+        {
+          "id": "itm-1781623079084-88",
+          "itemCode": "8.6",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide & Cast Reinforced Concrete 1:2:4 Grade 25 on the ground beam (40 cm height x 30 cm width), in the police post as per drawings. Rates to include for form work and curing for 7 days min, as directed by the engineer. The rebar rate is in below item, Note: the detailing of rebar is 3 in the top and 3 in the bottom in the beam of ø12 mm bars, and stirrups of ø6 mm@ 20 cm c/c",
+          "unit": "m3",
+          "quantity": 10,
+          "unitRate": 4100,
+          "totalRate": 41000
+        },
+        {
+          "id": "itm-1781623079084-89",
+          "itemCode": "8.7",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide and lay granular fill material of 60 cm depth of approved type in layers not exceeding 200mm thick well-watering, leveling and compaction with as specified for the floor in the room by allowing 10 cm thick for plain concrete, as per drawings & specifications.",
+          "unit": "m3",
+          "quantity": 76.8,
+          "unitRate": 4100,
+          "totalRate": 314880
+        },
+        {
+          "id": "itm-1781623079084-90",
+          "itemCode": "8.8",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide and build 1½ (one and half) brick wall height 2.3 m, in cement sand mortar 1:8, For all walls as per specifications, drawings and directions of the Engineer.",
+          "unit": "m2",
+          "quantity": 191,
+          "unitRate": 3800,
+          "totalRate": 725800
+        },
+        {
+          "id": "itm-1781623079084-91",
+          "itemCode": "8.9",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide & Cast Reinforced Concrete 1:2:4 tie beam/ ring beam (20 cm height x 30 cm width) for police post, as per drawings. Rates to include for form work and curing for 7 days min, as directed by the engineer. The rebar rate is in below item, Note: the detailing of rebar is 2 top and 3 bottom in the beam of ø12 mm bars, and stirrups of ø6 mm@ 20cm c/c",
+          "unit": "m3",
+          "quantity": 5,
+          "unitRate": 4100,
+          "totalRate": 20500
+        },
+        {
+          "id": "itm-1781623079084-92",
+          "itemCode": "8.10",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide and build 1½ (one and half) brick wall height 1.2 m, in cement sand mortar 1:8, For Office 1, Office 2, and Hall walls which will have zinc roof as per specifications, drawings and directions of the Engineer.",
+          "unit": "m2",
+          "quantity": 36.9,
+          "unitRate": 3800,
+          "totalRate": 140220
+        },
+        {
+          "id": "itm-1781623079084-93",
+          "itemCode": "8.11",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide and build 1½ (one and half) brick wall height 0.6 m, in cement sand mortar 1:8, For Cell 1, Cell 2, Store 1 and Store 2 walls which will have RCC Slab roof as per specifications, drawings and directions of the Engineer.",
+          "unit": "m2",
+          "quantity": 30.3,
+          "unitRate": 3800,
+          "totalRate": 115140
+        },
+        {
+          "id": "itm-1781623079084-94",
+          "itemCode": "8.12",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide & Cast Reinforced Concrete 1:2:4 roof beam/ slab beam (30x20cm) for the 2 Cells, 2 Stores, as per drawings. Rates to include for form work and curing for 7 days min., as directed by the engineer. The rebar rate is in below item, Note: the detailing of rebar is 2 top and 3 bottom in the beam of ø12 mm bars, and stirrups of ø6 mm@ 20cm c/c",
+          "unit": "m3",
+          "quantity": 3,
+          "unitRate": 4100,
+          "totalRate": 12300
+        },
+        {
+          "id": "itm-1781623079084-95",
+          "itemCode": "8.11",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide & Cast Reinforced Concrete slab, for the 2 Cell and 2 Store, thickness 12 cm, rate 1:2:4 the mesh of ø12 mm should be 15cm spacing both side, as per drawings. Rates to include for form work and curing for 7 days min., as directed by the engineer.",
+          "unit": "m3",
+          "quantity": 7.3,
+          "unitRate": 4100,
+          "totalRate": 29930
+        },
+        {
+          "id": "itm-1781623079084-96",
+          "itemCode": "8.13",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Supply and fix reinforcement bars 12 mm or other diam, all as per the drawing. Price shall include supply, cutting, bending, placing and tying bars all as per the structural drawings.",
+          "unit": "ton",
+          "quantity": 1.8,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-97",
+          "itemCode": "8.14",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide & Cast Plain concrete 1:3:6 Grade 20, for floors, 10 cm thick min. Rate to include for surface rendering with 1:3:6 cement mix and floated with cement. Also rate to include for form work, workmanship and curing for 7 days minimum. in floors, as directed by the engineer.",
+          "unit": "M2",
+          "quantity": 110,
+          "unitRate": 4100,
+          "totalRate": 451000
+        },
+        {
+          "id": "itm-1781623079084-98",
+          "itemCode": "8.12",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Supply and fix the rafters RHS 80x40x1 mm, with antirust, fixed on the wall by height 3.3 m from Grade Beam, @ 2 m c/c",
+          "unit": "ml",
+          "quantity": 55,
+          "unitRate": 2500,
+          "totalRate": 137500
+        },
+        {
+          "id": "itm-1781623079084-99",
+          "itemCode": "8.15",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Supply and fix the purlins RHS 60X30X1 mm, with antirust, fixed on the rafters @0.9 m c/c.",
+          "unit": "ml",
+          "quantity": 75,
+          "unitRate": 2500,
+          "totalRate": 187500
+        },
+        {
+          "id": "itm-1781623079084-100",
+          "itemCode": "8.16",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide and fix roof for thw 2 Offices and Hall, from corrugated metal sheets (zinc) of 0.35 mm thickness, fixed to steel rafters, including all ridges, fixing bolts, J bolts, connection washers and all other necessary accessories as per manufacturer's specifications.",
+          "unit": "m2",
+          "quantity": 85,
+          "unitRate": 3500,
+          "totalRate": 297500
+        },
+        {
+          "id": "itm-1781623079084-101",
+          "itemCode": "8.13",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide and fix suspended ceiling from gypsum board square tiles 60x 60 cm, and Aluminium frames T profile, and the suspended hanging system, including aluminum L profile. The tiles shall be approved by the Engineer prior to supplying on site",
+          "unit": "m2",
+          "quantity": 66,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-102",
+          "itemCode": "8.17",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide and build 1 (one) brick wall 1:8 c/s mortar for parapets wall and steps curping wall, 0.4 m height as per specifications, drawings and directions of the Engineer.",
+          "unit": "m2",
+          "quantity": 33,
+          "unitRate": 3800,
+          "totalRate": 125400
+        },
+        {
+          "id": "itm-1781623079084-103",
+          "itemCode": "8.18",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Supply, provide & apply Internal roofs, walls & external walls, Plastering 20 mm thick cement sand 1:8 mix finished semi rough for external walls & smooth internally, in the room walls. parapet, external retaining wall of corridor and steps, Curing up to three day’s minimum.",
+          "unit": "m2",
+          "quantity": 700,
+          "unitRate": 1800,
+          "totalRate": 1260000
+        },
+        {
+          "id": "itm-1781623079084-104",
+          "itemCode": "8.14",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Supply and apply three (3) coats of water based emulsion paint of approved brand, manufacture and color on internal walls as directed by site Engineer. The price is inclusive of applying quick drying prime coat.",
+          "unit": "m2",
+          "quantity": 300,
+          "unitRate": 1400,
+          "totalRate": 420000
+        },
+        {
+          "id": "itm-1781623079084-105",
+          "itemCode": "8.19",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Supply and apply three (3) coats of water based emulsion paint of approved brand, manufacture and color on internal roofs as directed by site Engineer. The price is inclusive of applying quick drying prime coat.",
+          "unit": "m2",
+          "quantity": 50,
+          "unitRate": 1400,
+          "totalRate": 70000
+        },
+        {
+          "id": "itm-1781623079084-106",
+          "itemCode": "8.2",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Supply and apply three (3) coats of water based, weather shield external emulsion paint of approved brand and manufacture, and color as directed by site engineer. For external walls and parapet",
+          "unit": "m2",
+          "quantity": 300,
+          "unitRate": 1400,
+          "totalRate": 420000
+        },
+        {
+          "id": "itm-1781623079084-107",
+          "itemCode": "8.15",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "supply instal lighting and ventilation opens size 60 x 30 cm, fabricated from steel rectanguler pipes RHS 6x3 cm and 16 mm mild steel bars, sixbanda and namly for mosquitonet",
+          "unit": "nos",
+          "quantity": 8,
+          "unitRate": 15500,
+          "totalRate": 124000
+        },
+        {
+          "id": "itm-1781623079084-108",
+          "itemCode": "8.21",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Supply, Install and paint ribbed heavy-duty steel Window of size 120x120 cm with frames and transparent fiberglass. The work includes protection bars, sxbanda and mosquito steel screens/ nemly 2 layers and all accessories. the sample shall be approved before fabricating. For 2 Offices.",
+          "unit": "no",
+          "quantity": 4,
+          "unitRate": 8500,
+          "totalRate": 34000
+        },
+        {
+          "id": "itm-1781623079084-109",
+          "itemCode": "8.22",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Supply, Install and paint ribbed heavy duty steel door of size 220x120 cm with frames And steel sheet 2mm thick and accessories including lock (turkish lock). For For Hall entrance.",
+          "unit": "no",
+          "quantity": 1,
+          "unitRate": 8500,
+          "totalRate": 8500
+        },
+        {
+          "id": "itm-1781623079084-110",
+          "itemCode": "8.16",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Ditto for D2 size 220x100 cm for 2 Offices and 2 Stores",
+          "unit": "no",
+          "quantity": 4,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-111",
+          "itemCode": "8.23",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Supply, Install and paint ribbed heavy duty steel door of size 220x120 cm with frames D3 az per the drawing from mild steel 16 mm @ 10 cm c/c and accessories including lock (turkish lock). For 2 Cells.",
+          "unit": "no",
+          "quantity": 2,
+          "unitRate": 8500,
+          "totalRate": 17000
+        },
+        {
+          "id": "itm-1781623079084-112",
+          "itemCode": "8.24",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide and lay light weight plain concrete (khafga) 10 cm average thickness on the new roofs of 2 Cells and 2 Stores, maintaining proper slope and fixing of roof drainage pipes from pvc pipes 4 inchs.",
+          "unit": "m2",
+          "quantity": 45,
+          "unitRate": 4100,
+          "totalRate": 184500
+        },
+        {
+          "id": "itm-1781623079084-113",
+          "itemCode": "8.17",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "POLICE POST IN DALIL BABIKER, NORTH DARFUR",
+          "description": "Provide and apply water proof sealant for the roof on top of new applied khafga",
+          "unit": "m2",
+          "quantity": 45,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-114",
+          "itemCode": "8.18",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 2, ELECTRICAL",
+          "description": "Ceiling mounted sweep fan Vortices NORDIK DESIGN 1S 160/60\" (61460*) 14m3/h with Accessories like wall mounted 5-Position Speed Control, Infrared remote-control unit, non-corrosive type blades, regulator, fan hook, extension rod and all other accessories required. Minimum fan-to-floor distance shall be 230cm. Price shall include PVC insulated conductors of 3x2.5mm2 inside PVC conduit of 16mm diameter including junction boxes with covers and insulating screw cap connectors.",
+          "unit": "no",
+          "quantity": 6,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-115",
+          "itemCode": "8.19",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 2, ELECTRICAL",
+          "description": "Type 1, disano 825EL Comfort (156538-00) with 4x18W",
+          "unit": "No",
+          "quantity": 10,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-116",
+          "itemCode": "8.2",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 2, ELECTRICAL",
+          "description": "Type 6, disano 921 Hydro (164534-00) with 2x36W (4 inch lamp) with wiring",
+          "unit": "no",
+          "quantity": 4,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-117",
+          "itemCode": "8.21",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 2, ELECTRICAL",
+          "description": "Flush mounting Single socket outlet of 16A 1Phase.",
+          "unit": "no",
+          "quantity": 6,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-118",
+          "itemCode": "8.22",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 2, ELECTRICAL",
+          "description": "Single Switch",
+          "unit": "no",
+          "quantity": 6,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-119",
+          "itemCode": "8.23",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 2, ELECTRICAL",
+          "description": "Double Switch.",
+          "unit": "no",
+          "quantity": 3,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-120",
+          "itemCode": "8.24",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 2, ELECTRICAL",
+          "description": "Supply and fix 105W energy saving lamp with wiring of 2x2.5mm2 cable inside PVC conduit of 16mm diameter to be fixed at outside the police post",
+          "unit": "no",
+          "quantity": 2,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-121",
+          "itemCode": "8.25",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 2, ELECTRICAL",
+          "description": "1 Pc 100A, MCCB, 3 Phase (Main Switch)",
+          "unit": "no",
+          "quantity": 1,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-122",
+          "itemCode": "8.26",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 3, LATRINES",
+          "description": "Excavate to the required depth for pit. The work includes disposal of excavation to an approved area.",
+          "unit": "M3",
+          "quantity": 27.66,
+          "unitRate": 900,
+          "totalRate": 24894
+        },
+        {
+          "id": "itm-1781623079084-123",
+          "itemCode": "8.27",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 3, LATRINES",
+          "description": "Supply and build brick continues foundation with cement mortar (1:6). The width of wall 40cm (two brick) under the reinforced slab beam. Depth I m or directed by the Engineer",
+          "unit": "m2",
+          "quantity": 12.2,
+          "unitRate": 900,
+          "totalRate": 10980
+        },
+        {
+          "id": "itm-1781623079084-124",
+          "itemCode": "8.28",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 3, LATRINES",
+          "description": "Supply and cast reinforced concrete beam (1:2:4), 30 cm width & 20 cm depth with 5 bars 12 mm .Rates to include for form work and curing for 7 days min, as directed by the engineer. Note: the detailing of rebar is 2 in the top and 3 in the bottom in the beam of ø12 mm bars, and stirrups of ø6 mm@ 20 cm c/c",
+          "unit": "M3",
+          "quantity": 0.98,
+          "unitRate": 900,
+          "totalRate": 882
+        },
+        {
+          "id": "itm-1781623079084-125",
+          "itemCode": "8.29",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 3, LATRINES",
+          "description": "Supply and cast reinforceed concrete slab (1:2:4), for the 3 latrines, thickness 15 cm, the mesh of ø 12 mm should be 15 cm spacing both side, as per drawings. Rates to include for form work and curing for 7 days min., as directed by the engineer.",
+          "unit": "M3",
+          "quantity": 1.45,
+          "unitRate": 4100,
+          "totalRate": 5945
+        },
+        {
+          "id": "itm-1781623079084-126",
+          "itemCode": "8.3",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 3, LATRINES",
+          "description": "Supply and build brick for external walls of Latrine in and the parapet wall with cement mortar (1:6). The width of wall 30cm (one and half brick).",
+          "unit": "m2",
+          "quantity": 30.5,
+          "unitRate": 3800,
+          "totalRate": 115900
+        },
+        {
+          "id": "itm-1781623079084-127",
+          "itemCode": "8.31",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 3, LATRINES",
+          "description": "Supply and build brick for the internal walls of Latrine and parapet wall with cement mortar (1:6), The width of wall 20cm (one brick)",
+          "unit": "m2",
+          "quantity": 12.38,
+          "unitRate": 3800,
+          "totalRate": 47044
+        },
+        {
+          "id": "itm-1781623079084-128",
+          "itemCode": "8.32",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 3, LATRINES",
+          "description": "Supply and lay plaster of cement mortar (1:6) for internal and external walls and parapet.",
+          "unit": "m2",
+          "quantity": 85.76,
+          "unitRate": 1800,
+          "totalRate": 154368
+        },
+        {
+          "id": "itm-1781623079084-129",
+          "itemCode": "8.33",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 3, LATRINES",
+          "description": "Supply and paint 3 coats of an approved type and color emulsion paint for internal and external use of walls and parapet,",
+          "unit": "m2",
+          "quantity": 85.76,
+          "unitRate": 1400,
+          "totalRate": 120064
+        },
+        {
+          "id": "itm-1781623079084-130",
+          "itemCode": "8.34",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 3, LATRINES",
+          "description": "Supply and fix a rectangular hollow section RHS steel pipe 80x40x1 mm as a rafter. The work includes pre painting, fixing on the walls using all necessary concrete, plates, bolts, welding and accessories.",
+          "unit": "ml",
+          "quantity": 6,
+          "unitRate": 2500,
+          "totalRate": 15000
+        },
+        {
+          "id": "itm-1781623079084-131",
+          "itemCode": "8.35",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 3, LATRINES",
+          "description": "Supply and fix a hollow rectangular steel section 60x30mm as a purlin. The work includes pre painting, fixing on the rafters using all necessary plates, bolts, welding and accessories.",
+          "unit": "ml",
+          "quantity": 6,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-132",
+          "itemCode": "8.36",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 3, LATRINES",
+          "description": "Supply and fix a pre painted corrugated steel sheets 0.35mm thick, The work includes, fixing on the purlins using J bolts with washer and all necessary accessories.",
+          "unit": "m2",
+          "quantity": 10,
+          "unitRate": 3500,
+          "totalRate": 35000
+        },
+        {
+          "id": "itm-1781623079084-133",
+          "itemCode": "8.37",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 3, LATRINES",
+          "description": "Supply, Install and paint double leaves heavy duty steel door of size 200x80 cm with frames And rabbid steel sheet and accessories including lock. for D4 size 200x80 cm for 3 latrines",
+          "unit": "no",
+          "quantity": 3,
+          "unitRate": 8500,
+          "totalRate": 25500
+        },
+        {
+          "id": "itm-1781623079084-134",
+          "itemCode": "8.38",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 3, LATRINES",
+          "description": "supply instal liting and ventilation opens size 40 x 30 cm, fabricated from steel rectanguler pipes RHS 6x3 cm, sixbanda and namly for mosquitonet",
+          "unit": "nos",
+          "quantity": 3,
+          "unitRate": 15500,
+          "totalRate": 46500
+        },
+        {
+          "id": "itm-1781623079084-135",
+          "itemCode": "8.39",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 4, WATER TANK",
+          "description": "Purchase, Supply and install approved quality of elevated water plastic tank of 1000 liter capacity, the price is inclusive of fixing on 1000mm elevated masonry support (brick wall plinth) as shown on the drawing and site plan. Exact location to be determined on site.",
+          "unit": "job",
+          "quantity": 1,
+          "unitRate": 3800,
+          "totalRate": 3800
+        },
+        {
+          "id": "itm-1781623079084-136",
+          "itemCode": "8.4",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 5, Chain-link Fence Construction",
+          "description": "Excavation and pouring concrete 1:2:4 for fence support posts size of footing 0.4x0.4x0.5 cum.",
+          "unit": "pcs",
+          "quantity": 32,
+          "unitRate": 1500,
+          "totalRate": 48000
+        },
+        {
+          "id": "itm-1781623079084-137",
+          "itemCode": "8.41",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 5, Chain-link Fence Construction",
+          "description": "Supply and fix chain-link fence supports 2\" circular steel pipes of 2mm thickness and height not less than 2.0 m above ground and 30 cm under NGL, fixed in plain concrete (1:3:6) footing size (0.40m x 0.40m x 0.50m) with welding to steel angles size 1.5cm x 1.5 cm inside the footing. the supports distances to be @ 2.5 m c/c. The price is inclusive of applying antirust paint to the fence posts and gates.",
+          "unit": "pcs",
+          "quantity": 32,
+          "unitRate": 1500,
+          "totalRate": 48000
+        },
+        {
+          "id": "itm-1781623079084-138",
+          "itemCode": "8.42",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 5, Chain-link Fence Construction",
+          "description": "Ditto for Supports at the corners are from 4” steel pipes fixed as above.",
+          "unit": "pcs",
+          "quantity": 4,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-139",
+          "itemCode": "8.43",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 5, Chain-link Fence Construction",
+          "description": "Supply and fix 3mm GI Chain-link height 2 m to be fixed on the supports, and welded well.",
+          "unit": "ml",
+          "quantity": 80,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-140",
+          "itemCode": "8.44",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 5, Chain-link Fence Construction",
+          "description": "Supply and fix Two painted12mm steel bars to be provided at top and bottom of fence according to drawings",
+          "unit": "ml",
+          "quantity": 160,
+          "unitRate": 0,
+          "totalRate": 0
+        },
+        {
+          "id": "itm-1781623079084-141",
+          "itemCode": "8.45",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 5, Chain-link Fence Construction",
+          "description": "Gate size (4 m x 2 m) consists of 2 leaves. External frame from steel box section 80x40x3mm and internal frames of steel box section 60x30mm. Leaf filling is with steel sections 20x40x3mm vertically and horizontally each 20 cm C/C. Gate supports are from steel pips 4'' fixed on plain concrete footing (0.40m x 0.40m x 0.50m). All steel sections must be painted with red oxide paint and 2 coats of approved oil paint",
+          "unit": "pcs",
+          "quantity": 1,
+          "unitRate": 1200,
+          "totalRate": 1200
+        },
+        {
+          "id": "itm-1781623079084-142",
+          "itemCode": "8.46",
+          "lotName": "LOT IV- MASONRY ELECTRICAL AND PLUMBING WORKS",
+          "subLotName": "BILL 5, Chain-link Fence Construction",
+          "description": "A fabricated mild steel visbilitry board measuring 2meter by 1meter with vertical mild steel columns of 80x40x3mm. The test and logo design to be as directed by engineer",
+          "unit": "pcs",
+          "quantity": 1,
+          "unitRate": 4800,
+          "totalRate": 4800
+        }
+      ]
+    }
+  ]
+}
