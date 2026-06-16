@@ -121,7 +121,7 @@ export default function RateApplierManager({
 
                 <div>
                   <label className="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">
-                    Unit Price (SDG)
+                    Unit Price (BHD)
                   </label>
                   <input
                     type="number"
@@ -212,7 +212,7 @@ export default function RateApplierManager({
 
                 <div className="text-right flex items-center gap-4 shrink-0">
                   <div className="space-y-0.5">
-                    <p className="text-xs font-bold text-slate-900 font-mono">{r.unitRate.toLocaleString()} SDG</p>
+                    <p className="text-xs font-bold text-slate-900 font-mono">{r.unitRate.toLocaleString()} BHD</p>
                     <p className="text-[10px] font-bold text-slate-400 capitalize">Per {r.unit}</p>
                   </div>
 

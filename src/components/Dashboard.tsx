@@ -142,7 +142,7 @@ export default function Dashboard({
             <div>
               <p className="text-xs font-bold text-slate-400 uppercase tracking-wider">Estimated Budget</p>
               <h3 className="text-3xl font-black text-slate-800 mt-2">
-                {totalBudget.toLocaleString(undefined, { maximumFractionDigits: 0 })} <span className="text-sm font-semibold text-slate-400">SDG</span>
+                {totalBudget.toLocaleString(undefined, { maximumFractionDigits: 0 })} <span className="text-sm font-semibold text-slate-400">BHD</span>
               </h3>
             </div>
             <div className="p-3 rounded-xl bg-amber-50 text-amber-600">
@@ -296,7 +296,7 @@ export default function Dashboard({
                       <p className="text-[10px] uppercase font-bold text-slate-400 tracking-wider">Estimated Total</p>
                       <p className="text-lg font-black text-slate-900">
                         {stats.total.toLocaleString(undefined, { maximumFractionDigits: 0 })}{" "}
-                        <span className="text-xs font-semibold text-slate-400 font-mono">SDG</span>
+                        <span className="text-xs font-semibold text-slate-400 font-mono">BHD</span>
                       </p>
                       
                       <div className="flex items-center gap-2 justify-end">

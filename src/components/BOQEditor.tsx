@@ -238,10 +238,10 @@ export default function BOQEditor({
     csvContent += `"${currentBoq.name.replace(/"/g, '""')}"\n`;
     csvContent += `"${(currentBoq.description || "").replace(/"/g, '""')}"\n`;
     csvContent += `Created on,${new Date(currentBoq.createdAt).toLocaleDateString()},Estimated By,${currentBoq.createdBy}\n`;
-    csvContent += `Base SDG Total,${totalBasePrice},Bidding SDG Markup,${totalMarkupPrice}\n\n`;
+    csvContent += `Base BHD Total,${totalBasePrice},Bidding BHD Markup,${totalMarkupPrice}\n\n`;
     
     // Grid Header
-    csvContent += "Item Code,Lot Name,Sub-Lot Name,Description,Unit,Quantity,Unit Rate (SDG),Total SDG\n";
+    csvContent += "Item Code,Lot Name,Sub-Lot Name,Description,Unit,Quantity,Unit Rate (BHD),Total BHD\n";
     
     // Rows
     currentBoq.items.forEach(item => {
@@ -369,7 +369,7 @@ export default function BOQEditor({
           <div className="space-y-1">
             <span className="text-[10px] uppercase font-bold tracking-wider text-slate-400">Pure Construction Base Cost</span>
             <h3 className="text-2xl font-black text-slate-800">
-              {totalBasePrice.toLocaleString()} <span className="text-sm font-bold text-slate-400 font-mono">SDG</span>
+              {totalBasePrice.toLocaleString()} <span className="text-sm font-bold text-slate-400 font-mono">BHD</span>
             </h3>
             <p className="text-xs text-slate-500">Accumulated line sum of custom inputs</p>
           </div>
@@ -406,7 +406,7 @@ export default function BOQEditor({
           <div className="pt-3 border-t border-slate-100 flex items-center justify-between">
             <span className="text-xs font-bold text-slate-450">Total Bidding price:</span>
             <span className="text-lg font-black text-indigo-700">
-              {totalMarkupPrice.toLocaleString(undefined, { maximumFractionDigits: 0 })} <span className="text-xs text-slate-400 font-bold font-mono">SDG</span>
+              {totalMarkupPrice.toLocaleString(undefined, { maximumFractionDigits: 0 })} <span className="text-xs text-slate-400 font-bold font-mono">BHD</span>
             </span>
           </div>
         </div>
@@ -420,7 +420,7 @@ export default function BOQEditor({
             </div>
             <h4 className="text-sm font-bold text-slate-805 uppercase tracking-tight">Instant Pricing Rate Applier</h4>
             <p className="text-xs text-slate-500 leading-relaxed">
-              Processes item descriptions, matches them against historical approved contract rates, and fills estimated SDG blanks immediately.
+              Processes item descriptions, matches them against historical approved contract rates, and fills estimated BHD blanks immediately.
             </p>
           </div>
 
@@ -518,8 +518,8 @@ export default function BOQEditor({
                 <th className="py-3 px-6">Description of Works</th>
                 <th className="py-3 px-3 w-16 text-center">Unit</th>
                 <th className="py-3 px-4 w-20 text-right">Qty</th>
-                <th className="py-3 px-5 w-32 text-right">Unit Rate (SDG)</th>
-                <th className="py-3 px-5 w-36 text-right font-black text-slate-600">Total SDG</th>
+                <th className="py-3 px-5 w-32 text-right">Unit Rate (BHD)</th>
+                <th className="py-3 px-5 w-36 text-right font-black text-slate-600">Total BHD</th>
                 <th className="py-3 px-3 w-14 text-center print:hidden">Edit</th>
               </tr>
             </thead>
@@ -612,7 +612,7 @@ export default function BOQEditor({
                       <td className="py-4 px-5 text-right font-medium">
                         {isEditing ? (
                           <div className="relative">
-                            <span className="absolute inset-y-0 left-0 pl-1.5 flex items-center text-[10px] text-slate-400 font-bold">SDG</span>
+                            <span className="absolute inset-y-0 left-0 pl-1.5 flex items-center text-[10px] text-slate-400 font-bold">BHD</span>
                             <input
                               type="number"
                               required
@@ -691,7 +691,7 @@ export default function BOQEditor({
                   -
                 </td>
                 <td className="py-4 px-5 text-right font-black text-slate-900 text-sm font-mono">
-                  {totalBasePrice.toLocaleString()} SDG
+                  {totalBasePrice.toLocaleString()} BHD
                 </td>
                 <td className="py-3 px-3 print:hidden bg-white"></td>
               </tr>
@@ -703,7 +703,7 @@ export default function BOQEditor({
                     BIDDING ESTIMATED MARGIN MARKUP (+{markupPercent}%)
                   </td>
                   <td className="py-3 px-5 text-right text-amber-900 font-black font-mono">
-                    {Math.round(totalBasePrice * (markupPercent / 100)).toLocaleString()} SDG
+                    {Math.round(totalBasePrice * (markupPercent / 100)).toLocaleString()} BHD
                   </td>
                   <td className="py-3 px-3 print:hidden"></td>
                 </tr>
@@ -715,7 +715,7 @@ export default function BOQEditor({
                   CLIENT NET PROPOSAL OFFER PRICE (GRAND TOTAL)
                 </td>
                 <td className="py-5 px-5 text-right text-base font-black text-amber-400 font-mono print:text-slate-950">
-                  {totalMarkupPrice.toLocaleString(undefined, { maximumFractionDigits: 0 })} SDG
+                  {totalMarkupPrice.toLocaleString(undefined, { maximumFractionDigits: 0 })} BHD
                 </td>
                 <td className="py-5 px-3 print:hidden"></td>
               </tr>

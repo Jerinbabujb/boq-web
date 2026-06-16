@@ -34,7 +34,7 @@ I can help clarify engineering details, estimate structural rates, verify compli
 
   // Quick prompt suggestions
   const SUGGESTED_PROMPTS = [
-    { label: "Suggest Excavation Rates", value: "What is a reasonable unit rate for manual vs excavations in Sudan SDG per PC?" },
+    { label: "Suggest Excavation Rates", value: "What is a reasonable unit rate for manual vs excavations in Sudan BHD per PC?" },
     { label: "Explain Item 1.6 Specifications", value: "What does item 1.6 represent? Detail the expand metal wall supported by RHS 60x30x3mm specifications." },
     { label: "Checklist for Lot 1.2 Columns", value: "Give me an engineering site inspection checklist for installing steel columns RHS 80x40x3mm with anti-rust." }
   ];
